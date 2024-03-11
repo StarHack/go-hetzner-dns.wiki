@@ -1,1 +1,1 @@
-* Usage samples 
+* Usage samples [https://github.com/StarHack/go-hetzner-dns/wiki/Usage](https://github.com/StarHack/go-hetzner-dns/wiki/Usage)

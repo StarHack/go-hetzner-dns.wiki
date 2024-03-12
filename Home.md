@@ -1,6 +1,6 @@
 # wiki
 
-The following page contains additional examples on how to use this package.
+The following page contains additional examples on how to use this Go module.
 
 ## Records
 
